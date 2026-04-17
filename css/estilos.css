@@ -1,0 +1,22 @@
+/* Esta clase le da un borde azul oscuro y redondea las esquinas de la imagen*/
+.borde-foto {
+    border: 5px solid #2D3670;
+    border-radius: 12px;
+}
+
+/* Esta clase le pone un fondo naranja, centra el texto y cambia el color de letra a blanco*/
+.caja-titulo {
+    color: #ffc107; 
+    border-bottom: 3px solid #ffc107; 
+    padding-bottom: 10px; 
+    text-transform: uppercase; 
+    font-weight: bold; 
+    margin-bottom: 20px;
+}
+
+/* Esta clase agranda la letra, la pone en negrita y le da color azul*/
+.letra-fuerte {
+    font-weight: bold;
+    font-size: 20px;
+    color: #2742F5;
+}
